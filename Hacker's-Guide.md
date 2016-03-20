@@ -11,7 +11,7 @@ DeepForge is built using WebGME, a framework for developing domain specific mode
 It is strongly recommended that [webgme-setup-tool](https://github.com/webgme/webgme-setup-tool) is used when adding custom visualizations, plugins, etc, and can be installed with `npm install -g webgme-setup-tool`. JSHint is also strongly recommended.
 
 ## Getting started
-First, follow the instructions in the [Installation Guide](https://github.com/brollb/deepforge/wiki/Installation-Guide) to get a DeepForge Server running locally. However, rather than starting the server with
+First, follow the instructions in the [Installation Guide](https://github.com/dfst/deepforge/wiki/Installation-Guide) to get a DeepForge Server running locally. However, rather than starting the server with
 
 ```
 npm start
