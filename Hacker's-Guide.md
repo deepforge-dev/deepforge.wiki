@@ -8,7 +8,7 @@ DeepForge is built using WebGME, a framework for developing domain specific mode
 + [Details of the WebGME datamodel](https://docs.google.com/presentation/d/1tX8pjM-otx0pOR11SnqHLXdLB9V12jO1N6ewss44_Zw/edit)
 + [Source on Github](https://github.com/webgme/webgme)
 
-It is strongly recommended that [webgme-setup-tool](https://github.com/webgme/webgme-setup-tool) is used when adding custom visualizations, plugins, etc, and can be installed with `npm install -g webgme-setup-tool`. JSHint is also strongly recommended.
+It is strongly recommended that [webgme-cli](https://github.com/webgme/webgme-cli) is used when adding custom visualizations, plugins, etc, and can be installed with `npm install -g webgme-cli`. JSHint is also strongly recommended.
 
 ## Getting started
 First, follow the instructions in the [Installation Guide](https://github.com/dfst/deepforge/wiki/Installation-Guide) to get a DeepForge Server running locally. However, rather than starting the server with
