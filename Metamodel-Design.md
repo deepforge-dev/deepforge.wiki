@@ -1,8 +1,11 @@
-# Metamodel Design notes
 This page contains notes and comments on the design choices of the DeepForge 'nn' metamodel (language design).
 
 ## Hidden attributes
-In DeepForge, hidden attributes are denoted with TODO
+In DeepForge, hidden attributes could be denoted two main different ways:
+- inferred from naming convention
+- specified in the attribute meta
+
+Specifying it in the attribute meta is a cleaner solution but could potentially have collisions in the future. However, as this will provide a more explicit specification of hidden attributes (rather than implying from a naming convention), this is the approach used in DeepForge.
 
 ## Integration of Torch Specific Information
 This is not standard for model integrated computing. Generally, you have the model then, potentially, multiple possible outputs. That is, the mapping from the model to the output format is contained in the respective plugins.
