@@ -8,3 +8,4 @@
 
 **Design Notes**
 * [[Metamodel-Design]]
+* [[Pipeline-Design]]

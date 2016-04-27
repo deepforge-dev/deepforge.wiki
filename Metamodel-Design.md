@@ -4,6 +4,7 @@ This page contains notes and comments on the design choices of the DeepForge 'nn
 In DeepForge, hidden attributes could be denoted two main different ways:
 - inferred from naming convention
 - specified in the attribute meta
+- inferred from attribute meta
 
 Specifying it in the attribute meta is a cleaner solution but could potentially have collisions in the future. However, as this will provide a more explicit specification of hidden attributes (rather than implying from a naming convention), this is the approach used in DeepForge.
 
