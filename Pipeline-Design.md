@@ -49,8 +49,8 @@ input/b/res.xml
 In the above example, the value of `a` and `b` are retrieved by loading the respective `init.lua` files.
 
 ```lua
-local a = require('./input/a')  -- requiring './input/a/init.lua'
-local b = require('./input/b')
+a = require('./input/a')  -- requiring './input/a/init.lua'
+b = require('./input/b')
 
 -- rest of the file...
 ```
