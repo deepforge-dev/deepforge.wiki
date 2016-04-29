@@ -17,7 +17,7 @@ Operations are a generic concept in the DeepForge pipeline. Operations are simpl
 Data is visualized as connections in the pipeline. Data can have associated attributes, such as dimensionality. When a pipeline is executed, the data connection will also reference the output data of it's source operation.
 
 ## Execution
-When DeepForge executes a pipeline, a snapshot of the pipeline is taken and executed. The 
+When DeepForge executes a pipeline, a snapshot of the pipeline is taken and executed.
 
 ### Data
 The associated data of a data node is expected to contain an *init.lua* file and any other files required by the *init.lua* file. The *init.lua* file should not define any globals.
@@ -49,8 +49,8 @@ input/b/res.xml
 In the above example, the value of `a` and `b` are retrieved by loading the respective `init.lua` files.
 
 ```lua
-local a = require('./input/a')  -- requiring './input/a/init.lua'
-local b = require('./input/b')
+a = require('./input/a')  -- requiring './input/a/init.lua'
+b = require('./input/b')
 
 -- rest of the file...
 ```
