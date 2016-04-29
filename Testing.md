@@ -10,6 +10,11 @@ nodemon -w src -w test --exec npm test
 ```
 will result in the tests being automatically run whenever a src or test file is updated (saved). `nodemon can be installed from npm with `npm install -g nodemon`
 
+Also, make sure that you have the most up to date version of `webgme-cli`:
+```bash
+npm install -g webgme-cli
+```
+
 ## Plugins
 Plugins are generally tested by
 - loading a given seed
