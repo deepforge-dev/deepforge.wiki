@@ -54,18 +54,10 @@ It is worth noting that, when adding new test cases, you will often need to add 
 
 From the browser (dev mode):
 - Click on the logo in the top left
-- Select "Import Project"
+- Select "New Project"
 - Type "devTests" (and enter)
-- Select the file `src/seeds/devTests/devTests.webgmex`
+- Select the seed `devTests`
 - Click "Create"
 
 Now you have loaded the devTests seed and can add nodes as desired. Once you have made your given edits and want to use them in the tests, run `webgme new seed devTests` from the DeepForge root.
 
-Currently, you will also need to update the `webgmex` file that was used to load `devTests` initially (this step will be removed in future versions):
-
-From the browser (dev mode):
-- Open the `devTests` project
-- Click on "master" in the header bar (the branch name)
-- Select "Export branch..."
-	- This should download a file called `guest+devTests.webgmex`
-- Move and rename the downloaded file to `src/seeds/devTests/devTests.webgmex`
