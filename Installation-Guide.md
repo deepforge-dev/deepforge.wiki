@@ -29,12 +29,27 @@ Then install the project dependencies:
 npm install
 ```
 
-To run all executions locally start with `npm run local` and navigate to `http://localhost:8080` to start using DeepForge!
+To run all executions locally start with 
 
-Alternatively, run `npm start` locally and navigate to `http://localhost:8080` if jobs are going to be executed on a client.
+```
+npm run local
+``` 
 
-## DeepForge Clients
+and navigate to `http://localhost:8080` to start using DeepForge!
 
-There is no need to start a client if you use `npm run local`. This starts a local client for you!
+Alternatively, run `npm start` locally and navigate to `http://localhost:8080` if jobs are going to be executed on an external worker.
 
-To connect a client to execute jobs, start a worker with `npm run worker` on the client (make sure Torch7 and project packages are installed on the client!!).
+## DeepForge Worker
+If you are using `npm start` you will need to set up a DeepForge worker (`npm run local` starts a local worker for you!). DeepForge workers are slave machines connected to DeepForge which execute the provided jobs. This allows the jobs to access the GPU, etc, and provides a number of benefits over trying to perform deep learning tasks in the browser.
+
+Once DeepForge is installed on the worker, start it with
+
+```
+npm run worker
+```
+
+Note: If you are running the worker on a different machine, put the address of the DeepForge server as an argument to the command. For example:
+
+```
+npm run worker http://myaddress.com:1234
+```
