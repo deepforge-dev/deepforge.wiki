@@ -36,9 +36,9 @@ To run all executions locally start with
 npm run local
 ``` 
 
-and navigate to `http://localhost:8080` to start using DeepForge!
+and navigate to `http://localhost:8888` to start using DeepForge!
 
-Alternatively, run `npm start` locally and navigate to `http://localhost:8080` if jobs are going to be executed on an external worker.
+Alternatively, run `npm start` locally and navigate to `http://localhost:8888` if jobs are going to be executed on an external worker.
 
 ## DeepForge Worker
 If you are using `npm start` you will need to set up a DeepForge worker (`npm run local` starts a local worker for you!). DeepForge workers are slave machines connected to DeepForge which execute the provided jobs. This allows the jobs to access the GPU, etc, and provides a number of benefits over trying to perform deep learning tasks in the browser.
