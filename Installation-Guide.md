@@ -31,4 +31,10 @@ npm install
 
 To run all executions locally start with `npm run local` and navigate to `http://localhost:8080` to start using DeepForge!
 
-Alternatively, to execute jobs on a cluster, run `npm start` locally and navigate to `http://localhost:8080`. To connect a client to execute jobs, run `npm run worker` on the client (make sure Torch is installed on the client!!).
+Alternatively, run `npm start` locally and navigate to `http://localhost:8080` if jobs are going to be executed on a client.
+
+## DeepForge Clients
+
+There is no need to start a client if you use `npm run local`. This starts a local client for you!
+
+To connect a client to execute jobs, start a worker with `npm run worker` on the client (make sure Torch7 and project packages are installed on the client!!).
