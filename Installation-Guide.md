@@ -20,7 +20,7 @@ MONGO_URI="mongodb://pathToMyMongo.com:27017/myCollection" npm start
 First, clone the repository:
 
 ```
-git clone https://github.com/brollb/deepforge
+git clone https://github.com/dfst/deepforge.git
 ```
 
 Then install the project dependencies:
@@ -29,4 +29,6 @@ Then install the project dependencies:
 npm install
 ```
 
-Finally, start with `npm start` and navigate to `http://localhost:8080` to start using DeepForge!
+To run all executions locally start with `npm run local` and navigate to `http://localhost:8080` to start using DeepForge!
+
+Alternatively, to execute jobs on a cluster, run `npm start` locally and navigate to `http://localhost:8080`. To connect a client to execute jobs, run `npm run worker` on the client (make sure Torch is installed on the client!!).
