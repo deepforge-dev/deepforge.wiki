@@ -1,3 +1,5 @@
+**NOTICE: This page is out-of-date!** The general principles are correct but some of the details (exact directory structure) are inaccurate.
+
 # DeepForge *Pipeline* Design
 *Pipelines* (or *workflows*) in DeepForge allow users to diagram batches of operations to perform on data. This may include data normalization, transformation, ensembling models, etc.
 
