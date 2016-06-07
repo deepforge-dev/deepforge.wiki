@@ -1,3 +1,5 @@
+NOTICE: This page is out-of-date!
+
 This page contains notes and comments on the design choices of the DeepForge 'nn' metamodel (language design).
 
 ## Hidden attributes
