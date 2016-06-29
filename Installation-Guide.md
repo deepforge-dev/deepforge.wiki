@@ -7,6 +7,15 @@ The following dependencies are required. However, it is worth noting that the fo
 + MongoDB v3.0.7
 + [Torch](http://torch.ch/docs/getting-started.html#)
 
+# DeepForge Components
+DeepForge is composed of four main elements:
+- *Server*: Main component hosting all the project information and is connected to by the clients
+- *Database*: MongoDB database containing DeepForge, job queue for the workers, etc
+- *Worker*: Slave machine performing the actual machine learning computation
+- *Client*: The connected browsers working on DeepForge projects.
+
+Of course, only the *Server*, *Database* (MongoDB) and *Worker* need to be installed. If you are not going to execute any machine learning pipelines, installing the *Worker* can be skipped.
+
 # Installation
 ## MongoDB
 Download and install from the [website](https://www.mongodb.org/). If you are planning on running MongoDB locally on the same machine as DeepForge, simply start `mongod` and continue to setting up DeepForge.
@@ -30,7 +39,7 @@ Then install the project dependencies:
 npm install
 ```
 
-To run all executions locally start with 
+To run all components locally start with 
 
 ```
 npm run local
