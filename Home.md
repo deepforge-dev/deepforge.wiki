@@ -2,7 +2,7 @@
 - [What is DeepForge?](#what-is-deepforge)
 - [Design Goals](#design-goals)
 - [Features](#overview-and-features)
-- [Installation]()
+- [Installation](https://github.com/dfst/deepforge/wiki/Installation-Guide)
 
 ## What is DeepForge?
 Deep learning is a very promising, yet complex, area of machine learning. This complexity can both create a barrier to entry for those wanting to get involved in deep learning as well as slow the development of those already comfortable in deep learning.
