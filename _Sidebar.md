@@ -1,5 +1,6 @@
 **Intro**
 * [[Home]]
+* [[Installation Guide]]
 
 **Development**
 * [[Hacker's-Guide]]
