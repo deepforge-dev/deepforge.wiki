@@ -7,7 +7,7 @@
 ## What is DeepForge?
 Deep learning is a very promising, yet complex, area of machine learning. This complexity can both create a barrier to entry for those wanting to get involved in deep learning as well as slow the development of those already comfortable in deep learning.
 
-DeepForge is a development environment for deep learning using [Torch](http://torch.ch) focused on alleviating these problems.
+DeepForge is a development environment for deep learning focused on alleviating these problems. Leveraging the flexibility of [Torch](http://torch.ch), DeepForge is able to reduce the complexity of using deep learning while still providing advanced features such as creating custom layers.
 
 ## Design Goals
 As mentioned above, DeepForge focuses on two main goals:
