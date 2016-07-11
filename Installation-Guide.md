@@ -1,4 +1,4 @@
-Note: This is still a work in progress and should be considered incomplete. Suggestions, requests, etc, are welcome.
+Note: This is still a work in progress; suggestions, requests, etc, are welcome.
 
 # DeepForge Component Overview
 DeepForge is composed of four main elements:
