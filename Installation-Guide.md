@@ -1,5 +1,3 @@
-Note: This is still a work in progress; suggestions, requests, etc, are welcome.
-
 # DeepForge Component Overview
 DeepForge is composed of four main elements:
 - *Server*: Main component hosting all the project information and is connected to by the clients
