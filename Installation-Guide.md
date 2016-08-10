@@ -27,8 +27,46 @@ Download and install MongoDB from the [website](https://www.mongodb.org/). If yo
 If you are planning on running MongoDB remotely, set the environment variable "MONGO_URI" to the URI of the Mongo instance that DeepForge will be using:
 
 ```
-MONGO_URI="mongodb://pathToMyMongo.com:27017/myCollection" npm start
+MONGO_URI="mongodb://pathToMyMongo.com:27017/myCollection" deepforge start
 ```
+## Server
+The DeepForge server is included with the deepforge cli and can be started simply with 
+```
+deepforge start --server
+```
+
+By default, DeepForge will start on `http://localhost:8888`. However, the port can be specified with the `--port` option. For example:
+```
+deepforge start --server --port 3000
+```
+
+## Worker
+The DeepForge worker can be started with
+```
+deepforge start --worker
+```
+The worker will install dependencies the first time it is run (including torch, if it is not already installed). 
+
+To connect to a remote deepforge instance, add the url of the DeepForge server:
+```
+deepforge start --worker http://myaddress.com:1234
+```
+
+## Updating
+DeepForge can be updated with the command line interface rather simply:
+```
+deepforge update
+```
+
+By default, this will update both DeepForge and the local torch installation. To only update DeepForge, add the `--server` flag:
+```
+deepforge update --server
+```
+
+For more update options, check out `deepforge update --help`!
+
+# Manual Installation (Development)
+Installing DeepForge for development is essentially cloning the repository and then using `npm` (node package manager) to run the various start, test, etc, commands (including starting the individual components). The deepforge cli can still be used but must be referenced from `./bin/deepforge`. That is, `deepforge start` becomes `./bin/deepforge start` (from the project root).
 
 ## DeepForge Server
 First, clone the repository:
@@ -67,3 +105,6 @@ Note: If you are running the worker on a different machine, put the address of t
 ```
 npm run worker http://myaddress.com:1234
 ```
+
+## Updating
+Updating can be done the same as any other git project; that is, by running `git pull` from the project root. Sometimes, the dependencies need to be updated so it is recommended to run `npm install` following `git pull`.
