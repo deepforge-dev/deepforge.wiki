@@ -11,16 +11,10 @@ DeepForge is built using WebGME, a framework for developing domain specific mode
 It is strongly recommended that [webgme-cli](https://github.com/webgme/webgme-cli) is used when adding custom visualizations, plugins, etc, and can be installed with `npm install -g webgme-cli`. JSHint is also strongly recommended.
 
 ## Getting started
-First, follow the instructions in the [Installation Guide](https://github.com/dfst/deepforge/wiki/Installation-Guide) to get a DeepForge Server running locally. However, rather than starting the server with
+First, follow the instructions in the [Installation Guide](https://github.com/dfst/deepforge/wiki/Installation-Guide) to get a DeepForge Server running locally. Start the server with
 
 ```
-npm start
+./bin/deepforge start
 ```
 
-start it with
-
-```
-npm run start-dev
-```
-
-This will enable the developer mode which exposes both the datamodel and provides manual control over the visualization technique used on the active node.
+Next, you can enable the developer ui by navigating to `http://localhost:8888?layout=DefaultLayout`. This will enable the developer mode which exposes both the datamodel and provides manual control over the visualization technique used on the active node.
