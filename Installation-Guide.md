@@ -16,7 +16,7 @@ The following dependencies are required for each component:
   - MongoDB v3.0.7
 - *Worker*:
   - NodeJS v6.2.0 (used for job management logic)
-  - [Torch](http://torch.ch/docs/getting-started.html#)
+  - [Torch](http://torch.ch/docs/getting-started.html#) (this will be installed automatically by the cli when needed)
 - *Client*:
   - We recommend using Google Chrome and are not supporting other browsers (for now). In other words, other browsers can be used at your own risk.
 
