@@ -84,26 +84,26 @@ npm install
 To run all components locally start with 
 
 ```
-npm run local
+./bin/deepforge start
 ``` 
 
 and navigate to `http://localhost:8888` to start using DeepForge!
 
-Alternatively, if jobs are going to be executed on an external worker, run `npm start` locally and navigate to `http://localhost:8888`.
+Alternatively, if jobs are going to be executed on an external worker, run `./bin/deepforge start -s` locally and navigate to `http://localhost:8888`.
 
 ## DeepForge Worker
-If you are using `npm start` you will need to set up a DeepForge worker (`npm run local` starts a local worker for you!). DeepForge workers are slave machines connected to DeepForge which execute the provided jobs. This allows the jobs to access the GPU, etc, and provides a number of benefits over trying to perform deep learning tasks in the browser.
+If you are using `./bin/deepforge start -s` you will need to set up a DeepForge worker (`./bin/deepforge start` starts a local worker for you!). DeepForge workers are slave machines connected to DeepForge which execute the provided jobs. This allows the jobs to access the GPU, etc, and provides a number of benefits over trying to perform deep learning tasks in the browser.
 
 Once DeepForge is installed on the worker, start it with
 
 ```
-npm run worker
+./bin/deepforge start -w
 ```
 
 Note: If you are running the worker on a different machine, put the address of the DeepForge server as an argument to the command. For example:
 
 ```
-npm run worker http://myaddress.com:1234
+./bin/deepforge start -w http://myaddress.com:1234
 ```
 
 ## Updating
