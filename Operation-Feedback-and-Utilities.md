@@ -1,7 +1,7 @@
 Operations can provide real-time [notebook](https://github.com/facebook/iTorch)-esque feedback mechanisms using `deepforge` in the operation implementation.
 
 ## Graphing
-Graphs can be created with `deepforge.Graph`. A graph w/ the title 'My Example Graph' can be created as follows:
+Line graphs (2D) can be created with `deepforge.Graph`. A graph w/ the title 'My Example Graph' can be created as follows:
 
 ```
 local graph = deepforge.Graph('My Example Graph')
