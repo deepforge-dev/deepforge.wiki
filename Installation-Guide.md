@@ -11,11 +11,11 @@ Of course, only the *Server*, *Database* (MongoDB) and *Worker* need to be insta
 ## Installing dependencies
 The following dependencies are required for each component:
 - *Server*:
-  - NodeJS v6.2.0
+  - NodeJS v6.2.1
 - *Database*:
   - MongoDB v3.0.7
 - *Worker*:
-  - NodeJS v6.2.0 (used for job management logic)
+  - NodeJS v6.2.1 (used for job management logic)
   - [Torch](http://torch.ch/docs/getting-started.html#) (this will be installed automatically by the cli when needed)
 - *Client*:
   - We recommend using Google Chrome and are not supporting other browsers (for now). In other words, other browsers can be used at your own risk.
