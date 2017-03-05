@@ -108,3 +108,6 @@ Note: If you are running the worker on a different machine, put the address of t
 
 ## Updating
 Updating can be done the same as any other git project; that is, by running `git pull` from the project root. Sometimes, the dependencies need to be updated so it is recommended to run `npm install` following `git pull`.
+
+## Configuration
+After installing DeepForge, it can be helpful to check out [configuring DeepForge](https://github.com/deepforge-dev/deepforge/wiki/Configuration)
