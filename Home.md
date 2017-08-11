@@ -6,7 +6,7 @@
 - [Configuration](https://github.com/dfst/deepforge/wiki/Configuration)
 
 ## What is DeepForge?
-Deep learning is a very promising, yet complex, area of machine learning. This complexity can both create a barrier to entry for those wanting to get involved in deep learning as well as slow the development of those already comfortable in deep learning.
+Deep learning is a very effective, yet complex, area of machine learning. This complexity can both create a barrier to entry for those wanting to get involved in deep learning as well as slow the development of those already comfortable in deep learning.
 
 DeepForge is a development environment for deep learning focused on alleviating these problems. Leveraging the flexibility of [Torch](http://torch.ch), DeepForge is able to reduce the complexity of using deep learning while still providing advanced features such as defining custom layers.
 
